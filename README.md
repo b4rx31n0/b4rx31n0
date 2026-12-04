@@ -25,21 +25,41 @@
 
 ```bash
 ┌──(b4rx31n0㉿the-wired)-[~]
-└─$ cat identity.txt
+└─$ fastfetch
 
-  user      : b4rx31n0
-  location  : The Wired
-  status    : night
-  role      : student / developer
-  signal    : ██████████ connected
+         .-~~~~~~-.                b4rx31n0@the-wired
+      .'  .-~~-.  '.               ─────────────────────────────
+     /  .'  ||  '.  \              OS       : The Wired
+    |  /    ||    \  |             Host     : Student / Developer
+    | |-----()-----| |             Kernel   : Laravel
+    |  \    ||    /  |             Langs    : PHP · Blade · C · CSS
+     \  '.  ||  .'  /              Project  : sistem_pkl
+      '.  '-~~-'  .'               Uptime   : since the night began
+         '-~~~~~~-'                Status   : night
+                                   Signal   : ██████████ connected
+
+                                   ███ ███ ███ ███ ███ ███ ███ ███
 
 ┌──(b4rx31n0㉿the-wired)-[~]
 └─$ cat current.log
 
-  [>>] working on   : sistem_pkl & proyek web lainnya
-  [>>] learning     : Laravel & pengembangan web
-  [>>] interested   : web dev, sistem informasi, hal-hal di balik layar
-  [>>] contact      : github.com/b4rx31n0
+  [  OK  ] connected to the wired
+  [  OK  ] module loaded     : Laravel
+  [ .... ] compiling         : sistem_pkl & proyek web lainnya
+  [ .... ] learning          : Laravel & pengembangan web
+  [ >>>> ] interested in     : web dev, sistem informasi, hal-hal di balik layar
+
+┌──(b4rx31n0㉿the-wired)-[~]
+└─$ cat contact.txt
+
+  ╭───────────────────────────────────────────╮
+  │  [>>] contact : github.com/b4rx31n0       │
+  │  [>>] message : "no matter where you go,  │
+  │                  everyone's connected."   │
+  ╰───────────────────────────────────────────╯
+
+┌──(b4rx31n0㉿the-wired)-[~]
+└─$ _
 ```
 
 ---
