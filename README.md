@@ -4,7 +4,7 @@
 
 `present day, present time...`
 
-<img src="https://media1.tenor.com/m/BHWzXhUiDngAAAAC/lain-serial-experiments-lain.gif" width="420" alt="Lain" />
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmd6eTF4MjY1a3p3Zml4cnFnNXJoa2R3NnN2bmJ5bmF0czRjNHN1YSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PjjaiyzIi7LcymsN9A/giphy.gif" width="420" alt="Lain" />
 
 *"No matter where you go, everyone's connected."*
 
